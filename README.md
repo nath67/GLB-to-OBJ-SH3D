@@ -4,6 +4,7 @@ A script for converting GLB files to OBJ for Sweet Home 3D
 The following packages are required:
 * assimp
 * gltf-transform
+* imagemagick
 * zip
 
 ## Usage
