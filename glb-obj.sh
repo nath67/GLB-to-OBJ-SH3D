@@ -1,5 +1,12 @@
 #!/bin/bash
 
+set -e
+function cleanup()
+{
+    rm -rf "$outdir"
+}
+trap cleanup EXIT
+
 file="$1"
 scale="${2:-1}"
 
